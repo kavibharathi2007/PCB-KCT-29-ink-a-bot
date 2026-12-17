@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" font-family="Arial" font-size="13">
+<rect width="900" height="380" fill="#fff"/>
+<text x="450" y="28" text-anchor="middle" font-size="16" font-weight="bold">Intelligent Steel Sorting System: side view (belt-free)</text>
+<g stroke="#333" stroke-width="2" fill="none">
+<polygon points="70,130 200,130 200,140 70,140" fill="#2f9e44"/>
+<polygon points="200,140 820,235 820,245 200,150" fill="#8b949e"/>
+</g>
+<text x="135" y="120" text-anchor="middle">Weigh platform</text>
+<rect x="95" y="60" width="90" height="26" fill="#ffe8d9" stroke="#d9480f"/><text x="140" y="78" text-anchor="middle">QR + ToF gate</text>
+<g fill="#f2b200" stroke="#555">
+<rect x="270" y="150" width="60" height="6" transform="rotate(8 270 150)"/><rect x="400" y="170" width="60" height="6" transform="rotate(8 400 170)"/>
+<rect x="530" y="190" width="60" height="6" transform="rotate(8 530 190)"/><rect x="650" y="208" width="60" height="6" transform="rotate(8 650 208)"/>
+</g>
+<text x="500" y="135" text-anchor="middle">Trapdoors (only the target one opens)</text>
+<g fill="#eef3fb" stroke="#3b82f6" stroke-width="2">
+<rect x="250" y="290" width="90" height="60"/><rect x="380" y="290" width="90" height="60"/><rect x="510" y="290" width="90" height="60"/><rect x="640" y="290" width="90" height="60"/></g>
+<rect x="770" y="290" width="90" height="60" fill="#fde8e8" stroke="#e03131" stroke-width="2"/>
+<g text-anchor="middle"><text x="295" y="325">Bin 1</text><text x="425" y="325">Bin 2</text><text x="555" y="325">Bin 3</text><text x="685" y="325">Bin 4/5</text><text x="815" y="325">REJECT</text></g>
+<text x="450" y="368" text-anchor="middle" fill="#555">Simplified view: the real design has 5 product bins + 1 reject bin (see mechanical/CAD)</text>
+</svg>
