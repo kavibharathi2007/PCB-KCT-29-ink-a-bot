@@ -1,5 +1,4 @@
-<img src="images/team29.jpg" width="500" alt="TraceFlow prototype">
-
+![TEAM29](./team29.jpng) 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Hackathon](https://img.shields.io/badge/PCB%20Cupid-Hardware%20Hackathon%204.0-blue.svg)](https://github.com/<your-username>/TEAM-29)
 [![Ultrasonic](https://img.shields.io/badge/Ultrasonic-Auto%20Detection-orange.svg)](firmware/controller/controller.ino)
