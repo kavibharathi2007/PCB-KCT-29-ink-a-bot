@@ -7,4 +7,4 @@
 [![RFID](https://img.shields.io/badge/RFID-Material%20ID-blue.svg)](hardware/README.md)
 [![Backend](https://img.shields.io/badge/Python-Flask%20%2B%20SQLite-brightgreen.svg)](server/app.py)
 [![Tests](https://img.shields.io/badge/tests-5%20passing-brightgreen.svg)](tests/test_server.py)
-[![Team](https://img.shields.io/badge/Team-29-brightgreen.svg)](https://github.com/<your-username>/TEAM-29)
+[![Team](https://img.shields.io/badge/Team-29-brightgreen.svg)](https://github.com/<your-username>/TEAM-29) 
